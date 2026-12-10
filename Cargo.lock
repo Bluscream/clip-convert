@@ -465,7 +465,7 @@ dependencies = [
  "imagesize 0.15.0",
  "log",
  "native-tls",
- "png 0.17.16",
+ "png 0.18.1",
  "regex",
  "resvg",
  "serde",
