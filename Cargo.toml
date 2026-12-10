@@ -56,7 +56,7 @@ evdev = "0.13"
 
 [target.'cfg(not(target_os = "linux"))'.dependencies]
 tray-icon = "0.25"
-global-hotkey = "0.8"
+global-hotkey = "0.11"
 
 [profile.release]
 opt-level = "z"
